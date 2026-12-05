@@ -168,7 +168,7 @@ $$
 
 ![safedrive-4.png](https://img.wblyu.top/autonomous-driving/safedrive-4.png)
 
-`FRNet` 负责回答：**自车会不会与某个对象在某个时刻发生碰撞，以及自车会不会在某个时刻驶出可行驶区域。**两个问题
+`FRNet` 负责回答：**自车会不会与某个对象在某个时刻发生碰撞以及自车会不会在某个时刻驶出可行驶区域**两个问题
 
 因此，`FRNet` 设计了两个互补的评价指标：**Pair-wise No Collision，简称 PwNC**，负责动态交互安全；**Time-wise Drivable Area Compliance，简称 TwDAC**，负责道路区域合规。最后，它再把这两项细粒度安全分数与模仿、效率、舒适性等规划指标合并，为每条候选轨迹形成总分，并选择得分最高的一条。
 
