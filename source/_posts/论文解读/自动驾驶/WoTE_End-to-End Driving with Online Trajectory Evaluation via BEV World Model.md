@@ -26,6 +26,7 @@ top_img: transparent
 # aside:
 # abcjs:
 # noticeOutdate:
+cover: https://img.wblyu.top/images/58616f7d6214f1dbb61ff96d8d88dc89.avif
 ---
 
 <!-- markdownlint-disable MD034 -->
